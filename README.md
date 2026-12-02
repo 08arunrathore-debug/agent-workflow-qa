@@ -12,5 +12,5 @@ For example, a read-only inventory task could specify an expected product lookup
 
 At the inspected initial revision, the repository contains only initialization and licensing files. No runnable evaluation engine, test suite, metrics or hosted service has been demonstrated. Implementation and validation remain future work. Existing [LICENSE](LICENSE) and [NOTICE](NOTICE) apply; this README does not change them.
 
-The [project concept case study](https://arunrathore.netlify.app/projects/agent-workflow-qa/) describes the intended scope and current development status.
+The [project concept case study](https://arunrathore.netlify.app/projects/agent-workflow-qa/) describes the intended scope and current development status. The [AI agent testing guide](https://arunrathore.netlify.app/blog/ai-agent-testing/) explains tool contracts and regression checks. The [LangGraph multi-agent architecture guide](https://arunrathore.netlify.app/blog/langgraph-multi-agent-architecture/) provides a related role-routing example for designing workflow-level tests. These guides are references, not evidence that this repository implements either workflow.
 
